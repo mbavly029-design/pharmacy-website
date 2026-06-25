@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>صيدلية الوفاء والأمل</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="dark-toggle" id="darkToggle">🌙</button>
+
+<header>
+    <h1>💊 صيدلية الوفاء والأمل</h1>
+    <p>د / ماجد مراد – صحتك أولويتنا</p>
+</header>
+
+<div class="container">
+
+    <!-- حالة الصيدلية -->
+    <section class="card status-card">
+        <h2>🟢 حالة الصيدلية</h2>
+        <p id="pharmacy-status">جاري التحقق...</p>
+        <small>📅 الصيدلية تعمل كل أيام الأسبوع</small>
+    </section>
+
+    <!-- مواعيد العمل -->
+    <section class="card">
+        <h2>⏰ مواعيد العمل</h2>
+        <p>من <strong>8 صباحًا</strong> حتى <strong>1:30 بعد منتصف الليل</strong></p>
+    </section>
+
+    <!-- الخدمات -->
+    <section class="card">
+        <h2>⭐ خدماتنا</h2>
+        <div class="features">
+            <div class="feature">
+                <i class="fa-solid fa-clock"></i>
+                خدمة حتى وقت متأخر
+            </div>
+            <div class="feature">
+                <i class="fa-brands fa-whatsapp"></i>
+                تواصل سريع
+            </div>
+            <div class="feature">
+                <i class="fa-solid fa-location-dot"></i>
+                موقع واضح
+            </div>
+        </div>
+    </section>
+
+    <!-- الخريطة -->
+    <section class="card">
+        <h2>📍 موقعنا</h2>
+
+        <div class="map-container">
+            <iframe
+                src="https://www.google.com/maps?q=30.137126774877053,31.321707875394388&hl=ar&z=16&output=embed"
+                loading="lazy">
+            </iframe>
+        </div>
+
+        <a class="open-map"
+           href="https://www.google.com/maps?q=30.137126774877053,31.321707875394388"
+           target="_blank">
+           فتح الموقع على Google Maps
+        </a>
+    </section>
+
+</div>
+
+<footer>
+    © 2026 صيدلية الوفاء والأمل – جميع الحقوق محفوظة
+</footer>
+
+<!-- زر واتساب -->
+<a class="whatsapp-btn" href="https://wa.me/201223545184" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
